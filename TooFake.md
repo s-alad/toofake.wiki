@@ -1,5 +1,3 @@
-# TooFake
-
 currently working with a minimum viable product. 
 work still in progress for more utility.
 
